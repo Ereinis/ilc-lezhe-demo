@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ILC Lezhë - International Learning Center</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header reveal">
+    <nav class="nav-shell">
+      <a class="brand" href="#" aria-label="ILC Lezhë home">
+        <img src="assets/ilc-symbol.png" alt="ILC Lezhë logo">
+        <span>
+          <strong>ILC LEZHË</strong>
+          <small>International Learning Centre</small>
+        </span>
+      </a>
+      <div class="nav-links" aria-label="Primary navigation">
+        <a class="active" href="#home" data-i18n="navHome">Home</a>
+        <a href="#about" data-i18n="navAbout">About us</a>
+        <a href="#courses" data-i18n="navCourses">Courses</a>
+        <a href="#exams" data-i18n="navExams">Exams</a>
+        <a href="#gallery" data-i18n="navGallery">Gallery</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+
+      <div class="nav-actions">
+        <button class="search-btn" aria-label="Search">
+          <span></span>
+        </button>
+        <button class="lang-toggle" id="languageToggle" type="button" aria-label="Switch language">
+          <span class="lang-pill"></span>
+          <span class="lang-option active" data-lang="en">EN</span>
+          <span class="divider">|</span>
+          <span class="lang-option" data-lang="sq">SQ</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <h1>
+          <span data-i18n="heroLine1">International</span>
+          <span data-i18n="heroLine2">Learning Center</span>
+          <strong data-i18n="heroCity">Lezhë</strong>
+        </h1>
+        <div class="red-line"></div>
+        <h2 data-i18n="heroSub">Learn today. Lead tomorrow.</h2>
+        <p data-i18n="heroText">Quality education, international standards and real opportunities for your future.</p>
+      </div>
+      <div class="hero-art reveal">
+        <img src="assets/hero-photo.png" alt="Students studying at ILC Lezhë">
+      </div>
+    </section>
+
+    <section class="stats reveal" id="about" aria-label="School statistics">
+      <article>
+        <div class="stat-icon group-icon"></div>
+        <div>
+          <h3>500+</h3>
+          <b data-i18n="students">Students</b>
+          <p data-i18n="studentsText">Trusted by hundreds of students every year.</p>
+        </div>
+      </article>
+      <article>
+        <div class="stat-icon cap-icon"></div>
+        <div>
+          <h3>15+</h3>
+          <b data-i18n="years">Years Experience</b>
+          <p data-i18n="yearsText">Delivering quality education since 2009.</p>
+        </div>
+      </article>
+      <article>
+        <div class="stat-icon globe-icon"></div>
+        <div>
+          <h3>6+</h3>
+          <b data-i18n="languages">Languages</b>
+          <p data-i18n="languagesText">Learn the world's top languages with us.</p>
+        </div>
+      </article>
+      <article>
+        <div class="stat-icon trophy-icon"></div>
+        <div>
+          <h3>95%</h3>
+          <b data-i18n="success">Exam Success Rate</b>
+          <p data-i18n="successText">High success rate in international exams and certifications.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="courses section" id="courses">
+      <h2 class="section-title reveal" data-i18n="coursesTitle">Our Courses</h2>
+      <div class="course-grid">
+        <article class="course-card reveal">
+          <div class="course-icon chat"></div>
+          <h3 data-i18n="englishTitle">English Language</h3>
+          <p data-i18n="englishText">Improve your speaking, listening, reading and writing skills.</p>
+          <a href="#contact" data-i18n="learnMore">Learn More</a>
+        </article>
+        <article class="course-card reveal">
+          <div class="flag germany"></div>
+          <h3 data-i18n="germanTitle">German Language</h3>
+          <p data-i18n="germanText">Learn German step by step with a communicative approach.</p>
+          <a href="#contact" data-i18n="learnMore">Learn More</a>
+        </article>
+        <article class="course-card reveal">
+          <div class="flag italy"></div>
+          <h3 data-i18n="italianTitle">Italian Language</h3>
+          <p data-i18n="italianText">Discover the beauty of Italian language and culture.</p>
+          <a href="#contact" data-i18n="learnMore">Learn More</a>
+        </article>
+        <article class="course-card reveal">
+          <div class="flag france"></div>
+          <h3 data-i18n="frenchTitle">French Language</h3>
+          <p data-i18n="frenchText">Build confidence and fluency in French with our classes.</p>
+          <a href="#contact" data-i18n="learnMore">Learn More</a>
+        </article>
+        <article class="course-card reveal">
+          <div class="course-icon computer"></div>
+          <h3 data-i18n="computerTitle">Computer Courses</h3>
+          <p data-i18n="computerText">Practical computer skills for school, work and everyday life.</p>
+          <a href="#contact" data-i18n="learnMore">Learn More</a>
+        </article>
+        <article class="course-card reveal">
+          <div class="course-icon book"></div>
+          <h3 data-i18n="ieltsTitle">IELTS / Cambridge Preparation</h3>
+          <p data-i18n="ieltsText">Prepare for IELTS, Cambridge and other international exams.</p>
+          <a href="#contact" data-i18n="learnMore">Learn More</a>
+        </article>
+      </div>
+      <div class="extra-panel" id="extraCourses" aria-hidden="true">
+        <div class="course-grid extra-grid">
+          <article class="course-card placeholder-card">
+            <div class="course-icon add-icon"></div>
+            <h3 data-i18n="manualCourseTitle">Add Course Title</h3>
+            <p data-i18n="manualCourseText">Add your course description here when you are ready.</p>
+            <a href="#contact" data-i18n="learnMore">Learn More</a>
+          </article>
+          <article class="course-card placeholder-card">
+            <div class="course-icon add-icon"></div>
+            <h3 data-i18n="manualCourseTitle">Add Course Title</h3>
+            <p data-i18n="manualCourseText">Add your course description here when you are ready.</p>
+            <a href="#contact" data-i18n="learnMore">Learn More</a>
+          </article>
+          <article class="course-card placeholder-card">
+            <div class="course-icon add-icon"></div>
+            <h3 data-i18n="manualCourseTitle">Add Course Title</h3>
+            <p data-i18n="manualCourseText">Add your course description here when you are ready.</p>
+            <a href="#contact" data-i18n="learnMore">Learn More</a>
+          </article>
+          <article class="course-card placeholder-card">
+            <div class="course-icon add-icon"></div>
+            <h3 data-i18n="manualCourseTitle">Add Course Title</h3>
+            <p data-i18n="manualCourseText">Add your course description here when you are ready.</p>
+            <a href="#contact" data-i18n="learnMore">Learn More</a>
+          </article>
+        </div>
+      </div>
+      <button class="btn small reveal dropdown-toggle" type="button" data-toggle="extraCourses" data-more-key="viewCourses" data-less-key="hideCourses" data-i18n="viewCourses">View All Courses</button>
+    </section>
+
+    <section class="exam-band" id="exams">
+      <div class="exam-intro reveal">
+        <h2 data-i18n="examsTitle">International Exams</h2>
+        <div class="mini-line"></div>
+        <p data-i18n="examsText">We prepare you for success in the world's most recognized exams and certifications.</p>
+        <a href="#contact" data-i18n="learnMore">Learn More</a>
+      </div>
+      <div class="exam-cards">
+        <article class="exam-card reveal"><strong>IELTS</strong><span data-i18n="ieltsPrep">IELTS Preparation</span></article>
+        <article class="exam-card reveal"><strong>Cambridge<br>English</strong><span data-i18n="cambridgePrep">Cambridge Exams</span></article>
+        <article class="exam-card reveal"><strong>TOEFL</strong><span data-i18n="toeflPrep">TOEFL Preparation</span></article>
+        <article class="exam-card reveal"><strong data-i18n="certificates">Certificates</strong><span data-i18n="certText">Language Certifications</span></article>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <h2 class="section-title reveal" data-i18n="galleryTitle">Gallery</h2>
+      <div class="gallery-row reveal">
+        <img src="assets/1.jpeg">
+        <img src="assets/2.jpeg">
+        <img src="assets/3.jpeg">
+        <img src="assets/4.jpeg">
+        <img src="assets/5.jpeg">
+        <img src="assets/6.jpeg">
+        <img src="assets/7.jpeg">
+      </div>
+      <div class="extra-panel" id="extraGallery" aria-hidden="true">
+        <div class="gallery-row extra-gallery">
+          <div class="gallery-placeholder" data-i18n="manualPhoto">Add Photo</div>
+          <div class="gallery-placeholder" data-i18n="manualPhoto">Add Photo</div>
+          <div class="gallery-placeholder" data-i18n="manualPhoto">Add Photo</div>
+          <div class="gallery-placeholder" data-i18n="manualPhoto">Add Photo</div>
+          <div class="gallery-placeholder" data-i18n="manualPhoto">Add Photo</div>
+        </div>
+      </div>
+      <button class="btn outline reveal dropdown-toggle" type="button" data-toggle="extraGallery" data-more-key="morePhotos" data-less-key="hidePhotos" data-i18n="morePhotos">View More Photos</button>
+    </section>
+
+    <section class="contact section" id="contact">
+      <h2 class="section-title reveal" data-i18n="contactTitle">Contact Us</h2>
+      <div class="contact-panel reveal">
+        <div class="contact-cards">
+          <a class="contact-card" href="mailto:info@ilclezhe.al">
+            <span class="contact-icon mail"></span>
+            <b data-i18n="emailLabel">Email</b>
+            <small>ilc.lezhe@yahoo.com</small>
+          </a>
+          <a class="contact-card" href="tel:0693757714">
+            <span class="contact-icon phone"></span>
+            <b data-i18n="phoneLabel">Phone Number</b>
+            <small>0693757714</small>
+          </a>
+          <a class="contact-card" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+            <span class="contact-icon instagram">◎</span>
+            <b data-i18n="instagramLabel">Instagram</b>
+            <small>@ilc.lezhe</small>
+          </a>
+        </div>
+        <address>
+          <p><span class="pin"></span><span data-i18n="address">Sheshi Gjergj Kastrioti,<br>Lezhë, Albania</span></p>
+        </address>
+        <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d884.5566942337314!2d19.644690966892057!3d41.77913122692972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1351e13c0a83d661%3A0xfed0e7a595f1ecb6!2sIlc%20Lezhe!5e0!3m2!1sen!2s!4v1781366778120!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer reveal">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#home" aria-label="ILC Lezhë home">
+          <img src="assets/ilc-symbol.png" alt="ILC Lezhë logo">
+          <span>
+            <strong>ILC LEZHË</strong>
+            <small>International Learning Centre</small>
+          </span>
+        </a>
+        <p data-i18n="footerTag">Empowering minds.<br>Building futures.</p>
+      </div>
+      <div>
+        <h3 data-i18n="quickLinks">Quick Links</h3>
+        <a data-i18n="navHome" href="#home">Home</a>
+        <a data-i18n="navAbout" href="#about">About Us</a>
+        <a data-i18n="navCourses" href="#courses">Courses</a>
+        <a data-i18n="navExams" href="#exams">Exams</a>
+        <a data-i18n="navGallery" href="#gallery">Gallery</a>
+        <a data-i18n="navContact" href="#contact">Contact</a>
+      </div>
+      <div>
+        <h3 data-i18n="navCourses">Courses</h3>
+        <a data-i18n="englishTitle" href="#courses">English Language</a>
+        <a data-i18n="germanTitle" href="#courses">German Language</a>
+        <a data-i18n="italianTitle" href="#courses">Italian Language</a>
+        <a data-i18n="frenchTitle" href="#courses">French Language</a>
+        <a data-i18n="computerTitle" href="#courses">Computer Courses</a>
+        <a data-i18n="ieltsFooter" href="#courses">IELTS / Cambridge Prep</a>
+      </div>
+      <div class="footer-contact">
+        <h3 data-i18n="navContact">Contact</h3>
+        <p><span class="pin light"></span>Sheshi Gjergj Kastrioti,<br>Lezhë, Albania</p>
+        <p><span class="phone light"></span>0693757714</p>
+        <p><span class="mail light"></span>ilc.lezhe@yahoo.com</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 ILC Lezhë. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
